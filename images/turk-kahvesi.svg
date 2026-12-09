@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Türk kahvesi çizimi">
+<rect width="200" height="200" rx="24" fill="#f1d3b3"/>
+<g fill="none" stroke="#2b1b14" stroke-width="4" stroke-linecap="round" opacity="0.5"><path d="M82 62 C74 52 90 46 82 34"/><path d="M100 62 C92 52 108 46 100 30"/><path d="M118 62 C110 52 126 46 118 34"/></g><ellipse cx="100" cy="162" rx="70" ry="10" fill="#2b1b14" opacity=".12"/><path d="M64 84 H136 L128 152 C127 158 122 160 118 160 H82 C78 160 73 158 72 152 Z" fill="#fffaf2" stroke="#2b1b14" stroke-width="3.5" stroke-linejoin="round"/><ellipse cx="100" cy="84" rx="36" ry="8" fill="#3a2016" stroke="#2b1b14" stroke-width="3.5"/><ellipse cx="100" cy="82" rx="26" ry="4.5" fill="#a97a55"/><path d="M64 112 H136" stroke="#c65d3b" stroke-width="5"/><path d="M136 96 C158 96 158 128 132 128" fill="none" stroke="#2b1b14" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hakkımızda | Mola Kahve</title>
+  <meta name="description" content="Mola Kahve'nin hikâyesi, çalışma saatleri, sık sorulan sorular ve iletişim bilgileri.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-ic">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>Mola Kahve</span>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <ul class="ana-menu" id="ana-menu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="rezervasyon.html">Rezervasyon</a></li>
+          <li><a href="hakkinda.html" aria-current="page">Hakkımızda</a></li>
+          <li><a href="menu.html#sepet">Sepet <span class="rozet" id="sepet-sayac" aria-label="Sepetteki ürün sayısı">0</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="ikon-dugme" id="tema-btn" type="button" aria-label="Karanlık temaya geç" aria-pressed="false">☾</button>
+      <button class="ikon-dugme menu-btn" id="menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">☰</button>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basligi">
+      <div class="container">
+        <h1>Hakkımızda</h1>
+        <p>Mola Kahve; kısa bir ara vermek isteyenler için tasarlanmış, kurgusal bir mahalle kafesidir.</p>
+      </div>
+    </section>
+
+    <section class="bolum" aria-labelledby="hikaye-baslik">
+      <div class="container hikaye-izgara">
+        <div>
+          <span class="ust-etiket">Hikâyemiz</span>
+          <h2 id="hikaye-baslik">Her mola iyi bir kahveyi hak eder</h2>
+          <p>Mola Kahve, “işe başlamadan önce beş dakika” diyen herkesin uğrak yeri olsun diye hayal edildi. Menümüz küçük, ama her ürünün arkasında bir düşünce var.</p>
+          <p>Bu site, <strong>Web Programlama</strong> dersi dönem sonu projesi kapsamında HTML, CSS ve JavaScript ile sıfırdan hazırlanmıştır. Mekân, ürünler ve iletişim bilgileri tamamen kurgusaldır.</p>
+        </div>
+        <div>
+          <table class="saat-tablosu" id="saat-tablosu">
+            <caption>Çalışma saatleri</caption>
+            <thead class="gorunmez"><tr><th scope="col">Gün</th><th scope="col">Saat</th></tr></thead>
+            <tbody>
+              <tr data-gun="1"><th scope="row">Pazartesi</th><td>Kapalı</td></tr>
+              <tr data-gun="2,3,4,5"><th scope="row">Salı – Cuma</th><td>08:00 – 22:00</td></tr>
+              <tr data-gun="6,0"><th scope="row">Cumartesi – Pazar</th><td>09:00 – 23:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum bolum-alt" aria-labelledby="sss-baslik">
+      <div class="container iki-sutun">
+        <div class="sss">
+          <h2 id="sss-baslik">Sık sorulan sorular</h2>
+          <details>
+            <summary>Rezervasyon zorunlu mu?</summary>
+            <p>Hayır. Hafta içi çoğunlukla yer bulunur; hafta sonu ve 5 kişiden büyük gruplar için rezervasyon öneriyoruz.</p>
+          </details>
+          <details>
+            <summary>Ücretsiz internet var mı?</summary>
+            <p>Evet. Tüm masalarda ücretsiz kablosuz internet ve belirli masalarda priz bulunur.</p>
+          </details>
+          <details>
+            <summary>Bitkisel süt seçeneği var mı?</summary>
+            <p>Tüm sütlü içeceklerimizi yulaf sütüyle hazırlayabiliyoruz.</p>
+          </details>
+          <details>
+            <summary>Evcil hayvanla gelebilir miyim?</summary>
+            <p>Bahçe alanımızda evcil dostlarınızı ağırlamaktan mutluluk duyarız.</p>
+          </details>
+        </div>
+
+        <div>
+          <h2>İletişim</h2>
+          <ul class="iletisim-listesi">
+            <li><strong>Adres</strong>Örnek Mah. Kahve Sk. No:1, İstanbul</li>
+            <li><strong>Telefon</strong>0212 000 00 00</li>
+            <li><strong>E-posta</strong><a href="mailto:merhaba@molakahve.example">merhaba@molakahve.example</a></li>
+          </ul>
+          <div class="btn-grup"><a class="btn" href="rezervasyon.html">Masa Ayırt</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-izgara">
+        <section aria-labelledby="f-hakkinda">
+          <h2 id="f-hakkinda">Mola Kahve</h2>
+          <p>Günün hızına bir virgül koyan, mahalle ölçeğinde kurgusal bir kafe. Bu site bir Web Programlama dersi projesidir.</p>
+        </section>
+        <section aria-labelledby="f-sayfalar">
+          <h2 id="f-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a href="hakkinda.html">Hakkımızda</a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-iletisim">
+          <h2 id="f-iletisim">İletişim</h2>
+          <ul>
+            <li>Örnek Mah. Kahve Sk. No:1, İstanbul</li>
+            <li>0212 000 00 00</li>
+            <li>merhaba@molakahve.example</li>
+          </ul>
+        </section>
+      </div>
+      <p class="footer-alt">© <span id="yil">2026</span> Mola Kahve · Kurgusal bir işletmedir, içerik ve çizimler öğrenci projesi için hazırlanmıştır.</p>
+    </div>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/hakkinda.js"></script>
+</body>
+</html>

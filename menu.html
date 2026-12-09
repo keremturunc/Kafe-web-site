@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menü | Mola Kahve</title>
+  <meta name="description" content="Mola Kahve menüsü: sıcak ve soğuk içecekler, tatlılar. Arayın, filtreleyin, sepetinizi oluşturun.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-ic">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>Mola Kahve</span>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <ul class="ana-menu" id="ana-menu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="menu.html" aria-current="page">Menü</a></li>
+          <li><a href="rezervasyon.html">Rezervasyon</a></li>
+          <li><a href="hakkinda.html">Hakkımızda</a></li>
+          <li><a href="menu.html#sepet">Sepet <span class="rozet" id="sepet-sayac" aria-label="Sepetteki ürün sayısı">0</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="ikon-dugme" id="tema-btn" type="button" aria-label="Karanlık temaya geç" aria-pressed="false">☾</button>
+      <button class="ikon-dugme menu-btn" id="menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">☰</button>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basligi">
+      <div class="container">
+        <h1>Menü</h1>
+        <p>İçecekleri ve tatlıları arayın, kategoriye göre süzün, fiyata göre sıralayın. Seçtikleriniz sepetinizde kalır.</p>
+      </div>
+    </section>
+
+    <div class="container menu-duzen">
+      <section aria-labelledby="urunler-baslik">
+        <h2 class="gorunmez" id="urunler-baslik">Ürün listesi</h2>
+
+        <div class="filtre-cubugu">
+          <div class="alan">
+            <label for="arama">Ürün ara</label>
+            <input type="search" id="arama" placeholder="Örn. latte, çikolata, limon" autocomplete="off">
+          </div>
+          <div class="alan">
+            <label for="siralama">Sırala</label>
+            <select id="siralama">
+              <option value="varsayilan">Önerilen</option>
+              <option value="ucuz">Fiyat: Düşükten yükseğe</option>
+              <option value="pahali">Fiyat: Yüksekten düşüğe</option>
+              <option value="ad">Ada göre (A-Z)</option>
+            </select>
+          </div>
+          <div class="kategori-dugmeleri" role="group" aria-label="Kategori filtresi">
+            <button type="button" data-kategori="hepsi" aria-pressed="true">Hepsi</button>
+            <button type="button" data-kategori="sicak" aria-pressed="false">Sıcak İçecekler</button>
+            <button type="button" data-kategori="soguk" aria-pressed="false">Soğuk İçecekler</button>
+            <button type="button" data-kategori="tatli" aria-pressed="false">Tatlılar</button>
+          </div>
+        </div>
+
+        <p class="sonuc-sayisi" id="sonuc-sayisi" aria-live="polite"></p>
+        <div class="urun-izgara" id="urun-listesi"></div>
+      </section>
+
+      <aside class="sepet-paneli" id="sepet" aria-labelledby="sepet-baslik">
+        <h2 id="sepet-baslik">Sepetiniz</h2>
+        <p id="sepet-bos" class="bos-mesaj" style="padding:1.2rem 0.8rem">Sepetiniz boş. Beğendiğiniz ürünün yanındaki “Sepete ekle” düğmesine basın.</p>
+        <ul class="sepet-liste" id="sepet-liste"></ul>
+        <div class="toplam-satir"><span>Toplam</span><span id="sepet-toplam">0 ₺</span></div>
+        <button class="btn" type="button" id="siparis-btn">Siparişi Tamamla</button>
+        <button class="btn btn-hayalet" type="button" id="bosalt-btn">Sepeti Boşalt</button>
+        <p class="siparis-mesaji" id="siparis-mesaji" role="status" hidden></p>
+      </aside>
+    </div>
+
+    <a class="fab" href="#sepet">Sepet (<span id="fab-sayac">0</span>)</a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-izgara">
+        <section aria-labelledby="f-hakkinda">
+          <h2 id="f-hakkinda">Mola Kahve</h2>
+          <p>Günün hızına bir virgül koyan, mahalle ölçeğinde kurgusal bir kafe. Bu site bir Web Programlama dersi projesidir.</p>
+        </section>
+        <section aria-labelledby="f-sayfalar">
+          <h2 id="f-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a href="hakkinda.html">Hakkımızda</a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-iletisim">
+          <h2 id="f-iletisim">İletişim</h2>
+          <ul>
+            <li>Örnek Mah. Kahve Sk. No:1, İstanbul</li>
+            <li>0212 000 00 00</li>
+            <li>merhaba@molakahve.example</li>
+          </ul>
+        </section>
+      </div>
+      <p class="footer-alt">© <span id="yil">2026</span> Mola Kahve · Kurgusal bir işletmedir, içerik ve çizimler öğrenci projesi için hazırlanmıştır.</p>
+    </div>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

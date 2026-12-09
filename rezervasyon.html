@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rezervasyon | Mola Kahve</title>
+  <meta name="description" content="Mola Kahve'de masa ayırtın. Tarih, saat ve kişi sayısını seçin.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">Ana içeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-ic">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>Mola Kahve</span>
+      </a>
+
+      <nav aria-label="Ana menü">
+        <ul class="ana-menu" id="ana-menu">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="menu.html">Menü</a></li>
+          <li><a href="rezervasyon.html" aria-current="page">Rezervasyon</a></li>
+          <li><a href="hakkinda.html">Hakkımızda</a></li>
+          <li><a href="menu.html#sepet">Sepet <span class="rozet" id="sepet-sayac" aria-label="Sepetteki ürün sayısı">0</span></a></li>
+        </ul>
+      </nav>
+
+      <button class="ikon-dugme" id="tema-btn" type="button" aria-label="Karanlık temaya geç" aria-pressed="false">☾</button>
+      <button class="ikon-dugme menu-btn" id="menu-btn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="ana-menu">☰</button>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-basligi">
+      <div class="container">
+        <h1>Masa Rezervasyonu</h1>
+        <p>Formu doldurun, yeriniz ayrılsın. Pazartesi günleri kapalıyız. Bu bir demodur; bilgileriniz yalnızca bu tarayıcıda saklanır.</p>
+      </div>
+    </section>
+
+    <section class="bolum" aria-labelledby="form-baslik">
+      <div class="container iki-sutun">
+        <div class="form-kart">
+          <h2 id="form-baslik">Rezervasyon bilgileri</h2>
+          <div class="form-ozet" id="form-ozet" role="alert"></div>
+
+          <form id="rezervasyon-formu" novalidate>
+            <div class="form-izgara">
+              <div class="alan tam">
+                <label for="ad">Ad soyad</label>
+                <input type="text" id="ad" name="ad" autocomplete="name" placeholder="Örn. Ayşe Yılmaz" aria-describedby="ad-hata">
+                <p class="hata-mesaji" id="ad-hata"></p>
+              </div>
+
+              <div class="alan">
+                <label for="telefon">Cep telefonu</label>
+                <input type="tel" id="telefon" name="telefon" autocomplete="tel" placeholder="05XX XXX XX XX" aria-describedby="telefon-hata">
+                <p class="hata-mesaji" id="telefon-hata"></p>
+              </div>
+
+              <div class="alan">
+                <label for="eposta">E-posta</label>
+                <input type="email" id="eposta" name="eposta" autocomplete="email" placeholder="ad@site.com" aria-describedby="eposta-hata">
+                <p class="hata-mesaji" id="eposta-hata"></p>
+              </div>
+
+              <div class="alan">
+                <label for="tarih">Tarih</label>
+                <input type="date" id="tarih" name="tarih" aria-describedby="tarih-hata">
+                <p class="hata-mesaji" id="tarih-hata"></p>
+              </div>
+
+              <div class="alan">
+                <label for="saat">Saat</label>
+                <select id="saat" name="saat" aria-describedby="saat-hata">
+                  <option value="">Saat seçin</option>
+                </select>
+                <p class="hata-mesaji" id="saat-hata"></p>
+              </div>
+
+              <div class="alan">
+                <label for="kisi">Kişi sayısı</label>
+                <input type="number" id="kisi" name="kisi" min="1" max="10" placeholder="1 - 10" aria-describedby="kisi-hata">
+                <p class="hata-mesaji" id="kisi-hata"></p>
+              </div>
+
+              <fieldset class="alan">
+                <legend>Oturma alanı</legend>
+                <div class="secenekler">
+                  <label><input type="radio" name="alan" value="İç mekan"> İç mekan</label>
+                  <label><input type="radio" name="alan" value="Bahçe"> Bahçe</label>
+                </div>
+                <p class="hata-mesaji" id="alan-hata"></p>
+              </fieldset>
+
+              <div class="alan tam">
+                <label for="not">Özel not <span class="ipucu">(isteğe bağlı)</span></label>
+                <textarea id="not" name="not" placeholder="Doğum günü, mama sandalyesi, alerji vb." aria-describedby="not-hata not-sayac"></textarea>
+                <span class="ipucu" id="not-sayac">0 / 200</span>
+                <p class="hata-mesaji" id="not-hata"></p>
+              </div>
+
+              <div class="alan tam">
+                <label class="secenekler" for="kvkk" style="font-weight:500">
+                  <span style="display:inline-flex;gap:0.5rem;align-items:flex-start">
+                    <input type="checkbox" id="kvkk" name="kvkk" aria-describedby="kvkk-hata" style="margin-top:0.3rem">
+                    <span>Bilgilerimin rezervasyon amacıyla kullanılmasını kabul ediyorum.</span>
+                  </span>
+                </label>
+                <p class="hata-mesaji" id="kvkk-hata"></p>
+              </div>
+            </div>
+
+            <button class="btn" type="submit">Rezervasyonu Kaydet</button>
+          </form>
+        </div>
+
+        <aside aria-labelledby="kayit-baslik">
+          <h2 id="kayit-baslik">Rezervasyonlarım</h2>
+          <p id="kayit-bos" class="bos-mesaj">Henüz kayıtlı rezervasyonunuz yok.</p>
+          <ul class="kayit-listesi" id="kayit-listesi"></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-izgara">
+        <section aria-labelledby="f-hakkinda">
+          <h2 id="f-hakkinda">Mola Kahve</h2>
+          <p>Günün hızına bir virgül koyan, mahalle ölçeğinde kurgusal bir kafe. Bu site bir Web Programlama dersi projesidir.</p>
+        </section>
+        <section aria-labelledby="f-sayfalar">
+          <h2 id="f-sayfalar">Sayfalar</h2>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="menu.html">Menü</a></li>
+            <li><a href="rezervasyon.html">Rezervasyon</a></li>
+            <li><a href="hakkinda.html">Hakkımızda</a></li>
+          </ul>
+        </section>
+        <section aria-labelledby="f-iletisim">
+          <h2 id="f-iletisim">İletişim</h2>
+          <ul>
+            <li>Örnek Mah. Kahve Sk. No:1, İstanbul</li>
+            <li>0212 000 00 00</li>
+            <li>merhaba@molakahve.example</li>
+          </ul>
+        </section>
+      </div>
+      <p class="footer-alt">© <span id="yil">2026</span> Mola Kahve · Kurgusal bir işletmedir, içerik ve çizimler öğrenci projesi için hazırlanmıştır.</p>
+    </div>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/rezervasyon.js"></script>
+</body>
+</html>
