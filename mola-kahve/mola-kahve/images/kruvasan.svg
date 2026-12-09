@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Kruvasan çizimi">
+<rect width="200" height="200" rx="24" fill="#fbe6b8"/>
+<ellipse cx="100" cy="162" rx="76" ry="13" fill="#2b1b14" opacity=".12"/><ellipse cx="100" cy="154" rx="70" ry="12" fill="#fffaf2" stroke="#2b1b14" stroke-width="3.5"/><path d="M22 138 C26 96 60 72 100 72 C140 72 174 96 178 138 C172 150 158 146 152 132 C136 116 64 116 48 132 C42 146 28 150 22 138 Z" fill="#e0a548" stroke="#2b1b14" stroke-width="3.5" stroke-linejoin="round"/><path d="M62 84 C58 98 60 112 66 122 M84 76 C80 92 80 108 84 118 M116 76 C120 92 120 108 116 118 M138 84 C142 98 140 112 134 122" fill="none" stroke="#2b1b14" stroke-width="3" stroke-linecap="round"/><path d="M44 108 C58 92 80 84 100 83" stroke="#f6d38f" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/>
+</svg>
